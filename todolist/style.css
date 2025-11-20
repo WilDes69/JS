@@ -1,0 +1,104 @@
+body {
+  font-size:30px;
+  font-family: 'Josefin Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0; 
+ /* background-image: url('https://cdn.pixabay.com/photo/2014/09/10/08/54/flipchart-440624_1280.jpg');*/
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+body.image{
+  background-image: url('https://cdn.pixabay.com/photo/2014/09/10/08/54/flipchart-440624_1280.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+ 
+}
+.space {
+  margin-right: 10px; /* Adjust the margin as needed for your desired spacing */
+}
+.toDoContainer {
+  text-align: center;
+}
+ 
+h1 {
+  margin-bottom: 20px;
+}
+#filterSelect{
+font-family: 'Josefin Sans', sans-serif;
+  padding:10px;
+   border-radius: 5px;
+}
+.AddTask input[type="text"]{
+  padding: 10px;
+  margin-right: 5px;
+   border-radius: 5px;
+  font-family: 'Josefin Sans', sans-serif;
+}
+.AddTask input[type="datetime-local"] {
+    padding: 8px;
+    margin-right: 5px;
+    font-family: 'Josefin Sans', sans-serif;
+   border-radius: 5px;
+  }
+ 
+.AddTask button {
+  padding: 10px 10px;
+  font-family: 'Josefin Sans', sans-serif;
+  background-color: white;
+  border-radius: 5px;
+}
+ 
+.filterTask {
+  margin-top: 10px;
+  padding:20px;
+   border-radius: 5px;
+}
+ 
+ul {
+  list-style: none;
+  padding: 0;
+}
+ 
+li {
+  font-family: 'Josefin Sans', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 5px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  color:#5e3131;
+   border-radius: 5px;
+}
+ 
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+ 
+.task-actions button {
+  margin-left: 10px;
+}
+/* Light Theme */
+body.light {
+  background-color: #fff;
+  color: #000;
+}
+ 
+/* Dark Theme */
+body.dark {
+  background-color: #333;
+  color: #fff;
+}
+ 
+/* Colorful Theme */
+body.colorful {
+  background-color: #ffcc00; /* Yellow background */
+  color: #003366; /* Dark blue text */
+}

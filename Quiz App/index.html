@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Quiz-Card">
+        <div id="questionBox" class="question">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores esse corporis incidunt voluptates ipsa voluptas accusamus veritatis inventore possimus at ex officia odio, commodi, explicabo dolore soluta officiis quas. Temporibus?
+            
+        </div>
+        <div class="options">
+            <ul id="answers">
+                <li id="opt1" onclick="button(this)">Test1</li>
+                <li id="opt2" onclick="button(this)">Test2</li>
+                <li id="opt3" onclick="button(this)">Test3</li>
+                <li id="opt4" onclick="button(this)">Test4</li>
+            </ul>
+        </div>
+        <div class="score">
+            <div class="next">
+                <button id="nextbtn" type="button" onclick="next()">Next</button>
+            </div>
+            <div class="scoreCard">
+                <span>Score : </span>
+                <span id="scoreCard">0</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style></style>
+</head>
+<body>
+    <h1 id="clock">00:00:00</h1>
+    <SCript>
+        function update(){
+            let now = new Date();
+            let hour = now.getHours().toString().padStart(2, "0");
+            let mnt = now.getMinutes().toString().padStart(2, "0");
+            let sec = now.getSeconds().toString().padStart(2, "0");
+            const clock = document.getElementById("clock");
+            clock.textContent = `${hour} : ${mnt} : ${sec}`
+        }
+        setInterval(update, 1000);
+        update();
+    </SCript>
+</body>
+
+</html>

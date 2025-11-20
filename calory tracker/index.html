@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>CALORY TRACKER</h1>
+        <div><label for="fooditem">Food Item : </label>
+            <input type="text" id="fooditem">
+        </div>
+
+        <div>
+            <label for="calories">Calories</label><input type="text" id="Calories">
+        </div>
+        <button id="ADDFOOD" onclick="addFood()">Add Food</button>
+        <table id="foodtable">
+            <tr>
+                <th>Food Item</th>
+                <th>Calories</th>
+                <th>Action</th>
+            </tr>
+        </table>
+
+        <div>
+            <h2 >Total Calories = <span id="totalcalories">0</span></h2>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

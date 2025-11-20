@@ -1,0 +1,85 @@
+@font-face {
+    font-family: myfont;
+    src: url(RobotWonders-6Rxd6.ttf);
+}
+body{
+    margin: 0px auto;
+    max-width: 1000px;
+    background: linear-gradient(#00ffea, #082e44);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: myfont;
+    padding-top: 150px;
+}
+*{
+    box-sizing: border-box ;
+    text-shadow: 0 0 5px #00ffea;
+
+}
+.Quiz-Card{
+    height: 400px;
+    width: 800px;
+    margin: 30px auto;
+    border-radius: 28px;
+    padding: 25px;
+    background-image: url('https://png.pngtree.com/background/20230617/original/pngtree-modern-dark-gradient-background-with-abstract-blue-and-black-light-pattern-picture-image_3699061.jpg');
+}
+.Quiz-Card .question{
+    min-height: 50px;
+    padding: 15px;
+    width: 100%;
+}
+.Quiz-Card .options{
+    float: left;
+    width: 100%;
+
+}
+.Quiz-Card .options ul{
+    list-style: none;
+    padding: 0%;
+    display: flex;
+    flex: wrap;
+    justify-content: space-between;
+}
+.Quiz-Card .options ul li{
+    display: inline-block;
+    background-image: url('https://thumbs.dreamstime.com/b/abstract-futuristic-bright-blue-cyan-molten-glass-waves-ripple-isolated-colorful-motion-graphics-d-illustration-transparent-130740343.jpg');
+    background-size: cover;
+    padding: 15px;
+    border-radius: 10px;
+    width: 46%;
+    margin: 10px;
+    cursor: pointer;
+}
+.Quiz-Card .options ul li .correct{
+    background: url('https://thumbs.dreamstime.com/b/futuristic-green-background-abstract-background-futuristic-green-background-abstract-background-illustration-sci-fi-neon-glowing-361190849.jpg');
+    background-size: cover;
+}
+.Quiz-Card .options ul li .incorrect{
+    background: url('https://img.lovepik.com/photo/60218/9407.jpg_wh860.jpg');
+    background-size: cover;
+}
+.score{
+    float: left;
+    width: 100;
+}
+.score .next button{
+    padding: 10px 60px ;
+    margin-left: 15px;
+    background: linear-gradient(#00d9ff, #00ff88);
+    border: none;
+    border-radius: 4px;
+    font-family: myfont;
+    transition:  0.3s ease-out ;
+}
+.score .next button:hover{
+    color: white;
+     background: linear-gradient(#00a3c0, #257a53);
+     cursor: pointer;
+    
+}
+.scoreCard{
+    width: 60%;
+    float: left;
+    line-height: 40px;
+}

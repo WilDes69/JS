@@ -1,0 +1,28 @@
+.container{
+    background: linear-gradient(#0400e7, #7b09c7);
+    text-align: center;
+    padding: 80px;
+    margin-left: 280px;
+    margin-right: 280px;
+}
+h1{
+    font-size: 60px;
+    color: white;
+}
+input{
+    font-size: 20px;
+    border: none;
+    color: aliceblue;
+    background-color: blue;
+}
+
+*{
+    font-family: font;
+    text-align: center;
+    color: white;
+    
+}
+@font-face {
+    font-family: font;
+    src: url(4181-font.ttf);
+}

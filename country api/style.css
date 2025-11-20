@@ -1,0 +1,49 @@
+.search-container{
+  
+    margin: 200px;
+    border: solid 3px;
+    background: linear-gradient(#0020d8, #ff00dd);
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    padding: 50px;
+}
+#countryName{
+    color: white;
+    font-size: 30px;
+    border-bottom: white;
+    background-color: #0026ff;
+    border: white solid 2px;
+    width: 15em;
+    border-radius: 10px;
+}
+#header{
+    color: azure;
+    font-size: 50px;
+}
+#submit{
+    color: aliceblue;
+    border: solid 2px white ;
+    background-color: #0026ff;
+    font-size: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+*{
+    font-family: font;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: font;
+    src: url(4181-font.ttf);
+}
+.flag-img{
+    display: block;
+    width: 45%;
+    min-width: 7.5em;
+}

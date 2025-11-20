@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toDoContainer">
+        <h1>ToDo-List</h1>
+        <div class="AddTask">
+            <input type="text" id="taskInput" placeholder="enter a task">
+            <input type="datetime-local" id="datetimeinput">
+            <button id="add-btn">Add</button>
+        </div>
+        <div class="filterTask">
+            <label >Show: <select name="" id="filterSelect">
+                <option value="all">All</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Pending</option>
+            </select></label>
+            
+        </div>
+        <div class="features">
+            <button id="markAllComplete">Mark All Complete</button>
+            <button id="ClearAll">Clear All</button>
+            
+        </div>
+        <div class="themecontainer">
+            <label >Theme: <select name="" id="themeSelect">
+                <option value="Image">Image</option>
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="Colorful">Colorful</option>
+            </select></label>
+            <input type="text" id="imageInput" placeholder="enter url image">
+        </div>
+        <ul id="tasklist"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

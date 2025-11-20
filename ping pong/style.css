@@ -1,0 +1,31 @@
+*{
+    font-family: font;
+    
+}
+@font-face {
+    font-family: font;
+    src: url(Font.otf);
+}
+
+body{
+    background: linear-gradient(90deg, #006cc5, #be0202);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h1{
+    text-align: center;
+    font-size: 70px;
+    color: rgb(255, 255, 255);
+    word-spacing: 8px;
+    letter-spacing: 2px;
+    
+}
+
+p{
+    color: rgb(255, 255, 255);
+    word-spacing: 8px;
+    letter-spacing: 2px;
+    text-align: center;
+}

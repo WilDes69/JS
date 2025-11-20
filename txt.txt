@@ -1,0 +1,18 @@
+font-family: Arial, Helvetica, sans-serif;
+   color: aliceblue;
+
+   const pokemonSprite = data.sprites.front_default;
+            const images = document.getElementById("images");
+            images.src = pokemonSprite;
+            images.style.display = "block";
+
+
+            <div id="card" style="display: none;">
+        <h1 id="name"></h1>
+        <br>
+        <img src="" id="images" >
+        <p id="TypeOfPokemon"></p>
+       
+    </div>
+
+     //<script src="script.js"></script>

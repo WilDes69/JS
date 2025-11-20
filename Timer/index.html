@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.cdnfonts.com/css/helvetica-neue-5" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="Container">
+        <h1>TIMER</h1>
+        <div id="inputs">
+            <input type="date" id="Date">
+            <input type="time" id="Targetted-time">
+            <br>
+            
+        </div>
+        <div id="display">
+            <p id="Warning"></p>
+            <h1><span id="Times">00:00:00:00</span></h1>
+        </div>
+        <div class="btns">
+             <button id="StartBtn" onclick="Start()" >Start</button>
+             <button id="PauseBtn" onclick="StopTime()">Pause</button>
+            <button id="ResetBtn" onclick="resetbtn()">Reset</button>
+        </div>
+       
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

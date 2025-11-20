@@ -1,0 +1,65 @@
+@import url('https://fonts.cdnfonts.com/css/helvetica-neue-5');
+*{
+    font-family: 'Helvetica Neue', sans-serif;
+    text-align: center;
+}
+
+body{
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20240522/pngtree-abstract-background-black-and-white-simple-modern-elegant-premium-image_15682871.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#file{
+    border-radius: 2px;
+    border: solid 0.5px black;
+    padding: 5px;
+    font-size: 20px;
+}
+
+  input[type="file"] {
+    display: none;
+  }
+
+  .custom-label {
+    background-color: #131313;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+  }
+
+  .custom-label:hover {
+    background-color: #202020;
+  }
+  .side_bar{
+    margin-left: 1em;
+    padding: 1em;
+  }
+  .group{
+    padding: .5em;
+    margin: 1em 0;
+  }
+  .container{
+    display: flex;
+
+  }
+  .group * , button{
+    display: block;
+    margin: .5em 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  button{
+    padding: 20px;
+    border-radius: 30px;
+    border: 1.2px solid black;
+    font-size: 20px;
+  }
+  textarea{
+    height: 100px;
+    padding: 1px;
+
+  }

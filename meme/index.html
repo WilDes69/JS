@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>MEME GENERATOR</h1>
+    <div class="container">
+        <canvas id="canvas"></canvas>
+        <div class="side_bar">
+            <p>Add Image</p>
+          
+
+            <label for="file" class="custom-label">Choose Your File</label>
+
+            <input type="file" id="file">
+            <div class="group">
+                <textarea placeholder="enter ur text" id="text"></textarea>
+                <input type="color" id="color">
+                <button id="addtext">add text</button>
+                
+            </div>
+            <button id="save">Save</button>
+        </div>
+        
+    </div>
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/460/fabric.js" integrity="sha512-d5yqsvICrC8y0ivNsNizSCHXjzireXYU6LmzAvcrL97GMwEn0VKx1vclEwvtsh/yPD2EcATnUG1oEtJuFcTE3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"> </script>
+    <script src="script.js"></script>
+</body>
+</html>

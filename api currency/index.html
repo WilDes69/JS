@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+    background: linear-gradient(#0400e7, #7b09c7);
+    text-align: center;
+    padding: 80px;
+    margin-left: 280px;
+    margin-right: 280px;
+}
+h1{
+    font-size: 60px;
+    color: white;
+}
+input{
+    font-size: 20px;
+    border: none;
+    color: aliceblue;
+    background-color: blue;
+}
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    
+}
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <H1>Currency Exchanger</H1>
+        <div class="inputCurrency" >
+            <input type="text" id="Input1">
+            <div class="option">
+                <select name="" id="selectionFrom">   </select>
+            </div>
+            
+            <div class="option">
+                <select name="" id="selectionTo">   </select>
+            </div>
+            <div class="BTNContainer">
+                <button id="Convert" onclick="getResult()">Convert</button>
+                <button id="Reset" onclick="Reset()">Reset</button>
+            </div>
+            <div class="resultContainer">
+                <h1 id="Final-Result"></h1>
+            </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

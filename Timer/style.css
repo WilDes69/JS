@@ -1,0 +1,42 @@
+@import url('https://fonts.cdnfonts.com/css/helvetica-neue-5');
+*{
+    font-family: 'Helvetica Neue', sans-serif;
+    text-align: center;
+}
+#Warning{
+    margin: 2px;
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+#Times{
+    font-size: 3.5em;
+    border-radius: 20px;
+    border: solid 3px black;
+    padding: 20px;
+    margin-top: 5px;
+}
+.btns button{
+    font-size: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    cursor: pointer;
+    
+    transition: ease-in-out 0.3s;
+}
+.btns button:hover{
+   color: black;
+   border: solid 2px black;
+   background-color: white;
+}
+#inputs input{
+    border-radius: 8px;
+    font-size: 35px;
+    margin: 14px;
+    background-color: white;
+    color: black;
+}

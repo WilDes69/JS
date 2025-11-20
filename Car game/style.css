@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+.hide {
+  display: none;
+}
+ 
+.car {
+  width: 300px;
+  height: 150px;
+  z-index: 1;
+  position: absolute;
+  bottom: 120px;
+  background-image: url("IMGS/CAR-removebg-preview.png");
+  background-size: auto;
+  transform: rotate(-90deg);
+}
+ 
+.GameArea {
+  width: 100%; /* Set the width to 100% */
+  max-width: 800px; /* Limit the maximum width */
+  height: 100vh;
+  background-color: rgb(29, 26, 26);
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  border-left: 10px dashed white;
+  border-right: 10px dashed white;
+}
+ 
+.lines {
+  width: 10px;
+  height: 50px;
+  background: #e6ea1a;
+  position: absolute;
+  margin-left: 50%; /* Center the lines horizontally */
+  transform: translateX(-50%); /* Center the lines horizontally */
+}
+ 
+.CarGame {
+  background-image: url("IMGS/360_F_101780352_I3bDsI4PGZ8hSOYxnknHS1vNp5cWokfw.jpg");
+  background-size: cover;
+ 
+}
+ 
+.other {
+  width: 180px;
+  height: 100px;
+  background-image: url("IMGS/images__6_-removebg-preview.png");
+  position: absolute;
+  bottom: 120px;
+  background-size: cover; /* Ensure the entire image is visible */
+  transform: rotate(-90deg);
+}
+ 
+ 
+.Score {
+  width: 80%;
+  max-width: 300px;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+   z-index: 2; 
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 4vw;
+  padding: 10px;
+  background-color: #000a02;
+  color: white;
+  border: 2px solid white;
+  box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+}
+ 
+ 
+/* Additional media query for smaller screens */
+@media (max-width: 768px) {
+  .Score {
+    font-size: 6vw; /* Adjust font size for smaller screens */
+    padding: 8px; /* Adjust padding for smaller screens */
+  }
+}
+ 
+.StartScreen {
+ 
+  position: absolute;
+  background-color: #010902;
+  color: white;
+  border: 2px solid white;
+  z-index: 1;
+  top: 30%; /* Adjust the positioning */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.1);
+  font-size: 4vw; /* Use viewport units for font size */
+  width: 80%; /* Set the width to a percentage */
+  max-width: 400px; /* Limit the maximum width */
+  cursor: pointer;
+  border-radius: 23px;
+ 
+  /* Adjustments for smaller screens */
+  @media (max-width: 768px) {
+    top: 20%; /* Adjust the top position for smaller screens */
+    font-size: 6vw; /* Adjust the font size for smaller screens */
+  }
+ 
+  /* Additional adjustments for larger screens */
+  @media (min-width: 1200px) {
+    top: 40%; /* Adjust the top position for larger screens */
+    font-size: 2vw; /* Adjust the font size for larger screens */
+    width: 60%; /* Adjust the width for larger screens */
+  }
+}
+ 
+ 
+button {
+  display: block;
+  margin: 3vh auto; /* Use viewport units for margin */
+  padding: 2vh 5vw; /* Use viewport units for padding */
+  background-color: #010e03;
+  color: white;
+  border: 2px solid white;
+  font-size: 4vw; /* Use viewport units for font size */
+  border-radius: 50px;
+}
+ 
+

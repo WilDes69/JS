@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elegant Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Shop Logo">ShopEase</div>
+    <nav aria-label="Primary">
+      <a href="#products">Products</a>
+      <a href="#cart">Cart</a>
+      <a href="#" onclick="alert('Thank you for visiting!')">About</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Shop with Elegance</h1>
+      <p>Explore our curated selection of quality items. Add your favorites to the cart and enjoy a smooth shopping experience.</p>
+    </section>
+ 
+    <section id="products" class="products" aria-label="Products for sale">
+      <!-- Product cards will be injected by JS -->
+    </section>
+ 
+    <aside id="cart" class="cart" aria-label="Shopping Cart" role="region">
+      <h2>Shopping Cart</h2>
+      <ul class="cart-list" aria-live="polite" aria-relevant="additions removals">
+        <li class="cart-empty">Your cart is empty.</li>
+      </ul>
+      <div class="cart-summary" aria-live="polite" aria-atomic="true">
+        <div class="cart-total-label">Total</div>
+        <div class="cart-total-value" id="cart-total">$0.00</div>
+      </div>
+      <button class="btn-checkout" id="btn-checkout" aria-label="Proceed to checkout">Checkout</button>
+    </aside>
+  </main>
+<script src="script.js"></script>
+ 
+</body>
+</html>
+ 
+ 
