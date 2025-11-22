@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="game">
+            <h3 >Ive selected a number from 1-100. can u make <br>Can u make an attempt</h3>
+            <div class="input-wrapper">
+                <input type="number" placeholder="00" id="guess">
+                <button id="check-btn">Guess</button>
+            </div>
+            <p id="no-of-guesses">No. of guesses: 0</p>
+            <p id="guessed-nums">Guess Numbers are: None</p>
+        </div>
+        <button id="restart">Restart</button>
+        <div class="result">
+            <div id="hint"></div>
+
+        </div>
+        <div id="riddle" class="riddle-clue"></div>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
